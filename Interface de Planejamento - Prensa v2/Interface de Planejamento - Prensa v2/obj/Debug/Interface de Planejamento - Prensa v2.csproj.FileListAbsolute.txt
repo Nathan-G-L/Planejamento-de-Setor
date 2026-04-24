@@ -1,0 +1,16 @@
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\bin\Debug\Interface de Planejamento - Prensa v2.exe.config
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\bin\Debug\Interface de Planejamento - Prensa v2.exe
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\bin\Debug\Interface de Planejamento - Prensa v2.pdb
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\bin\Debug\Workflow Abrasipa 4.6.dll
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\bin\Debug\Workflow Abrasipa 4.6.pdb
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\bin\Debug\Workflow Abrasipa 4.6.dll.config
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface_de_Planejamento___Prensa_v2.Form1.resources
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface_de_Planejamento___Prensa_v2.Horarios.resources
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface_de_Planejamento___Prensa_v2.Ofs_Prensa.resources
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface_de_Planejamento___Prensa_v2.Properties.Resources.resources
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface de Planejamento - Prensa v2.csproj.GenerateResource.cache
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface de Planejamento - Prensa v2.csproj.CoreCompileInputs.cache
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface de Planejamento - Prensa v2.csproj.CopyComplete
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface de Planejamento - Prensa v2.exe
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface de Planejamento - Prensa v2.pdb
+I:\Soluções em Desenvolvimento\Interface de Planejamento - Prensa v2\Interface de Planejamento - Prensa v2\obj\Debug\Interface de Planejamento - Prensa v2.csproj.AssemblyReference.cache
